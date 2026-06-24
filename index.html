@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guru Keertan R — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Guru Keertan <em>R.</em></div>
+  <ul class="nav-links">
+    <li><a onclick="scrollTo('about')" style="cursor:pointer">About</a></li>
+    <li><a onclick="scrollTo('skills')" style="cursor:pointer">Skills</a></li>
+    <li><a onclick="scrollTo('experience')" style="cursor:pointer">Experience</a></li>
+    <li><a onclick="scrollTo('projects')" style="cursor:pointer">Projects</a></li>
+    <li><a onclick="scrollTo('education')" style="cursor:pointer">Education</a></li>
+    <li><a onclick="scrollTo('contact')" style="cursor:pointer">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-line"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">
+      <span class="hero-tag-dot"></span>
+      Open to Opportunities · Bengaluru, India
+    </div>
+    <h1>Guru Keertan R.</h1>
+    <div class="hero-role">Software Developer &amp; <strong>DevOps Enthusiast</strong></div>
+    <p class="hero-desc">
+      Information Science graduate from VTU Bengaluru. I craft web applications end-to-end and bring them to life — from clean user interfaces to reliable deployment pipelines.
+    </p>
+    <div class="hero-cta">
+      <button onclick="scrollTo('projects')" class="btn btn-gold">View Projects</button>
+      <button onclick="scrollTo('contact')" class="btn btn-outline">Get in Touch</button>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <span class="section-eyebrow reveal">Who I am</span>
+    <h2 class="section-heading reveal">About Me</h2>
+    <div class="about-wrap">
+      <div class="about-text reveal">
+        <p>I'm a developer based in Bengaluru with hands-on experience across the web stack and DevOps practices. My academic foundation in Information Science from Vemana Institute of Technology (VTU) gave me the theory; two internships gave me the practice.</p>
+        <p>From building NLP chatbots to analyzing Twitter trends with LDA topic modeling, I enjoy projects that combine technical rigor with real-world insight. I take pride in writing clean, maintainable code and in being the kind of teammate others can rely on.</p>
+        <div class="about-kv">
+          <div class="kv-row"><span class="kv-key">Location</span><span class="kv-val">Bengaluru, Karnataka</span></div>
+          <div class="kv-row"><span class="kv-key">Degree</span><span class="kv-val">BE — Information Science, VTU</span></div>
+          <div class="kv-row"><span class="kv-key">Languages</span><span class="kv-val">English, Kannada, Telugu, Hindi</span></div>
+          <div class="kv-row"><span class="kv-key">Interests</span><span class="kv-val">Music, Cricket, Travel, NSS Volunteering</span></div>
+        </div>
+      </div>
+      <div class="about-metrics reveal">
+        <div class="metric">
+          <span class="metric-num">2</span>
+          <div class="metric-label">Internships</div>
+        </div>
+        <div class="metric">
+          <span class="metric-num">3</span>
+          <div class="metric-label">Projects Built</div>
+        </div>
+        <div class="metric">
+          <span class="metric-num">7+</span>
+          <div class="metric-label">Months Industry Exp.</div>
+        </div>
+        <div class="metric">
+          <span class="metric-num">4</span>
+          <div class="metric-label">Languages Spoken</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <span class="section-eyebrow reveal">Toolbox</span>
+    <h2 class="section-heading reveal">Skills &amp; Technologies</h2>
+    <div class="skills-outer reveal">
+      <div class="skill-row">
+        <div class="skill-cat">Frontend</div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">React</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-cat">Backend</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">XAMPP</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-cat">Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">C</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-cat">DevOps &amp; Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">CI/CD Basics</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-cat">Data / NLP</div>
+        <div class="skill-tags">
+          <span class="skill-tag">NLTK</span>
+          <span class="skill-tag">Gensim</span>
+          <span class="skill-tag">Matplotlib</span>
+          <span class="skill-tag">LDA</span>
+          <span class="skill-tag">VanderSentiment</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-cat">Soft Skills</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Leadership</span>
+          <span class="skill-tag">Communication</span>
+          <span class="skill-tag">Quick Learning</span>
+          <span class="skill-tag">Time Management</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <span class="section-eyebrow reveal">Work History</span>
+    <h2 class="section-heading reveal">Experience</h2>
+    <div class="exp-list reveal">
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-date">Sept 2024<br/>– Feb 2025</div>
+          <div class="exp-badge">6 Months</div>
+        </div>
+        <div class="exp-body">
+          <h3>DevOps Intern</h3>
+          <div class="exp-company">Rooman Technologies · Bengaluru</div>
+          <ul>
+            <li>Completed a 6-month internship focused on core DevOps practices and tooling.</li>
+            <li>Learned fundamentals of Git, Linux, Docker, and CI/CD pipelines through structured online sessions conducted under VTU.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-date">Oct 2023<br/>– Nov 2023</div>
+          <div class="exp-badge">1 Month</div>
+        </div>
+        <div class="exp-body">
+          <h3>Full Stack Development Intern</h3>
+          <div class="exp-company">Dev Minds · Bengaluru</div>
+          <ul>
+            <li>1-month onsite internship in full stack web development.</li>
+            <li>Developed a Dynamic To-Do List Web Application using HTML, CSS, and JavaScript.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <span class="section-eyebrow reveal">Built Things</span>
+    <h2 class="section-heading reveal">Projects</h2>
+    <div class="proj-grid reveal">
+      <div class="proj-card">
+        <div class="proj-num">01</div>
+        <div class="proj-type">Major Project · NLP / Data Science</div>
+        <h3>Hidden Narratives of Twitter Trends</h3>
+        <p>Applied Latent Dirichlet Allocation (LDA) to surface hidden topics within large Twitter datasets. Pre-processed tweet data, ran topic modeling, and visualized emerging sentiment patterns to reveal public narratives.</p>
+        <div class="proj-stack">
+          <span class="proj-pill">Python</span>
+          <span class="proj-pill">NLTK</span>
+          <span class="proj-pill">Gensim</span>
+          <span class="proj-pill">Matplotlib</span>
+          <span class="proj-pill">LDA</span>
+          <span class="proj-pill">VanderSentiment</span>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">02</div>
+        <div class="proj-type">Mini Project · Web Application</div>
+        <h3>Online Flight Booking System</h3>
+        <p>End-to-end flight booking management system with flight search, seat selection, booking flow, and cost estimation — built with PHP and XAMPP on a MySQL backend.</p>
+        <div class="proj-stack">
+          <span class="proj-pill">PHP</span>
+          <span class="proj-pill">XAMPP</span>
+          <span class="proj-pill">MySQL</span>
+          <span class="proj-pill">HTML / CSS</span>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">03</div>
+        <div class="proj-type">Mini Project · Chatbot</div>
+        <h3>JS Bot — NLP Chatbot</h3>
+        <p>Cross-platform NLP chatbot built in JavaScript with real-time response and API-driven knowledge accuracy. Led ongoing iterations to expand its conversational capability and coverage.</p>
+        <div class="proj-stack">
+          <span class="proj-pill">JavaScript</span>
+          <span class="proj-pill">NLP</span>
+          <span class="proj-pill">REST API</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <span class="section-eyebrow reveal">Academic Background</span>
+    <h2 class="section-heading reveal">Education</h2>
+    <div class="edu-list reveal">
+      <div class="edu-card">
+        <div>
+          <div class="edu-degree">BE — Information Science</div>
+          <div class="edu-school">Vemana Institute of Technology, VTU · Bengaluru · 2025</div>
+        </div>
+        <div class="edu-score-box">
+          <div class="edu-score">7.38</div>
+          <div class="edu-score-sub">CGPA / 10</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div>
+          <div class="edu-degree">PUC — PCMC</div>
+          <div class="edu-school">Narayana PU College · Bengaluru · 2021</div>
+        </div>
+        <div class="edu-score-box">
+          <div class="edu-score">82.5%</div>
+          <div class="edu-score-sub">Percentage</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule"/>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <span class="section-eyebrow reveal" style="display:block; text-align:center;">Let's connect</span>
+    <h2 class="section-heading reveal" style="display:block; text-align:center;">Get in Touch</h2>
+    <p class="reveal">I'm actively seeking full-time roles in Software Development or DevOps. Whether you have an opportunity, a collaboration idea, or just want to say hello — reach out.</p>
+    <div class="contact-grid reveal">
+      <a href="mailto:gurukeertan7@gmail.com" class="contact-item">
+        <span class="contact-icon">✉</span>
+        <span class="contact-label">Email</span>
+        <span class="contact-val">gurukeertan7@gmail.com</span>
+      </a>
+      <a href="tel:+917259756047" class="contact-item">
+        <span class="contact-icon">☏</span>
+        <span class="contact-label">Phone</span>
+        <span class="contact-val">+91 72597 56047</span>
+      </a>
+      <a href="https://www.linkedin.com/in/gurukeertan" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-icon">in</span>
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-val">/in/gurukeertan</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2025 Guru Keertan R.</span>
+  <span>Bengaluru, India</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
